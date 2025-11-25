@@ -18,12 +18,12 @@ function App() {
 
         <DisciplineSection
           id="music-tech"
-          title="MusicIcon Technology"
-          subtitle="Crafting immersive soundscapes and developing cutting-edge music production tools that push the boundaries of audio innovation."
+          title="Music Technology"
+          subtitle="I craft immersive soundscapes and develop music production tools trying to push boundaries of audio innovation."
           bulletPoints={[
             {
               icon: MusicIcon,
-              text: 'Audio production and sound design with industry-standard DAWs and synthesis tools',
+              text: 'Audio production and sound design using industry-standard DAWs and synthesis tools',
             },
             {
               icon: HeadphonesIcon,
@@ -75,7 +75,7 @@ function App() {
         <DisciplineSection
           id="drug-discovery"
           title="Drug Discovery Science"
-          subtitle="Advancing pharmaceutical research through computational methods and innovative approaches to molecular design and analysis."
+          subtitle="I was originally trained as a drug discovery scientist, majoring in Biochemistry and Molecular Biology and working in the pharmaceutical and biotech industry for over 10 years.  However, I'm Advancing pharmaceutical research through computational methods and innovative approaches to molecular design and analysis."
           bulletPoints={[
             {
               icon: MicroscopeIcon,
