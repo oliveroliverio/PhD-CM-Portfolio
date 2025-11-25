@@ -75,6 +75,7 @@ function App() {
         <DisciplineSection
           id="drug-discovery"
           title="Drug Discovery Science"
+          enableAnimatedText={true}
           subtitle="I was originally trained as a drug discovery scientist, majoring in Biochemistry and Molecular Biology and working in the pharmaceutical and biotech industry for over 10 years.  However, I'm Advancing pharmaceutical research through computational methods and innovative approaches to molecular design and analysis."
           bulletPoints={[
             {
